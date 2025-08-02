@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verpix Control Panel - Demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #1a1a2e; color: #ffffff; }
+        .card { background-color: #2d3748; border: none; border-radius: 10px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3); }
+        .navbar { box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+        .status-healthy { color: #10b981; }
+        .status-unhealthy { color: #ef4444; }
+        .badge-success { background-color: #10b981 !important; }
+        .badge-warning { background-color: #f59e0b !important; }
+        .badge-danger { background-color: #ef4444 !important; }
+        .status-item { display: flex; align-items: center; margin-bottom: 8px; font-size: 0.875rem; }
+        .status-item i { width: 20px; margin-right: 8px; }
+        .analysis-item { display: flex; align-items: center; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-chart-line me-2"></i>Verpix Control Panel
+            </a>
+            <span class="navbar-text">
+                <span class="badge bg-success">All Systems Operational</span>
+            </span>
+        </div>
+    </nav>
+
+    <div class="container-fluid mt-4">
+        <div class="row">
+            <!-- System Status Card -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card text-light h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <h6 class="card-title">System Status</h6>
+                                <div>
+                                    <div class="status-item">
+                                        <i class="fas fa-cog status-healthy"></i>
+                                        <span>Scheduler</span>
+                                        <span class="badge bg-success ms-auto">OK</span>
+                                    </div>
+                                    <div class="status-item">
+                                        <i class="fas fa-database status-healthy"></i>
+                                        <span>Database</span>
+                                        <span class="badge bg-success ms-auto">OK</span>
+                                    </div>
+                                    <div class="status-item">
+                                        <i class="fas fa-bell status-healthy"></i>
+                                        <span>Notifications</span>
+                                        <span class="badge bg-success ms-auto">OK</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <i class="fas fa-server fa-2x opacity-25"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Performance Metrics Card -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card text-light h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <h6 class="card-title">Performance</h6>
+                                <h4 class="mb-1">78.3%</h4>
+                                <p class="small mb-1">Win Rate</p>
+                                <p class="small mb-0">3 total picks</p>
+                            </div>
+                            <div>
+                                <i class="fas fa-trophy fa-2x opacity-25"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Today's Analysis Card -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card text-light h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <h6 class="card-title">Today's Analysis</h6>
+                                <div>
+                                    <div class="analysis-item">
+                                        <span class="badge bg-primary me-2">MLB</span>
+                                        <span class="small">2h ago</span>
+                                    </div>
+                                    <div class="analysis-item">
+                                        <span class="badge bg-warning me-2">NBA</span>
+                                        <span class="small">Never</span>
+                                    </div>
+                                    <div class="analysis-item">
+                                        <span class="badge bg-success me-2">NFL</span>
+                                        <span class="small">Never</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <i class="fas fa-brain fa-2x opacity-25"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions Card -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card text-light h-100">
+                    <div class="card-body">
+                        <h6 class="card-title">Quick Actions</h6>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-primary btn-sm">
+                                <i class="fas fa-play me-1"></i>Run Analysis
+                            </button>
+                            <button class="btn btn-info btn-sm">
+                                <i class="fas fa-paper-plane me-1"></i>Test Notification
+                            </button>
+                            <button class="btn btn-warning btn-sm">
+                                <i class="fas fa-pause me-1"></i>Pause Scheduler
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Information Row -->
+        <div class="row">
+            <!-- System Configuration -->
+            <div class="col-lg-6 mb-4">
+                <div class="card text-light">
+                    <div class="card-header">
+                        <h6 class="mb-0">
+                            <i class="fas fa-cog me-2"></i>System Configuration
+                        </h6>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Enabled Sports:</strong> MLB, NBA, NFL</p>
+                        <p><strong>Daily Analysis:</strong> 08:00 EST</p>
+                        <p><strong>Result Checks:</strong> Every 4 hours</p>
+                        <p><strong>Reports:</strong> 20:00 EST</p>
+                        <p><strong>Demo Mode:</strong> No</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Data -->
+            <div class="col-lg-6 mb-4">
+                <div class="card text-light">
+                    <div class="card-header">
+                        <h6 class="mb-0">
+                            <i class="fas fa-database me-2"></i>Live Data Status
+                        </h6>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Database:</strong> <span class="badge bg-success">Connected</span></p>
+                        <p><strong>Games Loaded:</strong> 3 MLB games</p>
+                        <p><strong>AI Picks:</strong> 3 active picks</p>
+                        <p><strong>API Integration:</strong> <span class="badge bg-success">Live</span></p>
+                        <p><strong>Telegram Bot:</strong> <span class="badge bg-success">Active</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Activity Row -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card text-light">
+                    <div class="card-header">
+                        <h6 class="mb-0">
+                            <i class="fas fa-history me-2"></i>Recent AI Picks
+                        </h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-dark table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Game</th>
+                                        <th>Pick</th>
+                                        <th>Confidence</th>
+                                        <th>Bookmaker</th>
+                                        <th>Odds</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>SEA vs OAK</td>
+                                        <td>Seattle Mariners -1.5</td>
+                                        <td><span class="badge bg-success">85%</span></td>
+                                        <td>FanDuel</td>
+                                        <td>+110</td>
+                                    </tr>
+                                    <tr>
+                                        <td>NYY vs BOS</td>
+                                        <td>New York Yankees ML</td>
+                                        <td><span class="badge bg-warning">78%</span></td>
+                                        <td>DraftKings</td>
+                                        <td>-165</td>
+                                    </tr>
+                                    <tr>
+                                        <td>LAD vs SF</td>
+                                        <td>Over 8.5</td>
+                                        <td><span class="badge bg-info">72%</span></td>
+                                        <td>BetMGM</td>
+                                        <td>-110</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
